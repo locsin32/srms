@@ -1,0 +1,89 @@
+/* ============================================
+   Custom CSS Styles for SRMS
+   Additional styles beyond Bootstrap
+   ============================================ */
+
+/* Set a light background color for the entire page */
+body {
+  background-color: #f8f9fa;
+}
+
+/* Style for the main navigation bar */
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+/* Card shadow effect for better visual appeal */
+.card {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Dashboard statistics cards */
+.stat-card {
+  transition: transform 0.2s ease-in-out;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+/* Table hover effect */
+.table-hover tbody tr:hover {
+  background-color: rgba(0, 123, 255, 0.05);
+}
+
+/* Form spacing */
+.form-group {
+  margin-bottom: 1rem;
+}
+
+/* Button spacing */
+.btn + .btn {
+  margin-left: 0.5rem;
+}
+
+/* Page header styling */
+.page-header {
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #e9ecef;
+}
+
+/* Success and error message alerts */
+.alert {
+  margin-bottom: 1rem;
+}
+
+/* Loading spinner centering */
+.loading-spinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+}
+
+/* Modal customizations */
+.modal-header {
+  background-color: #f8f9fa;
+}
+
+/* Footer styling */
+.footer {
+  margin-top: auto;
+  padding: 1rem 0;
+  text-align: center;
+  color: #6c757d;
+}
+
+/* Make the main content area take full height */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
